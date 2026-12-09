@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Student | BDU CampusID</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <a class="brand" href="index.html">BDU CampusID</a>
+            <nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="registration.html"
+                    class="active">Register Student</a><a href="students.html">Students</a><a
+                    href="contact.html">Contact Us</a></nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page" id="registration">
+            <div class="pagehead">
+                <h1>Student Registration &amp; Digital ID</h1>
+                <p class="muted">Complete the form to create a student ID card. The Student ID is assigned automatically
+                    and records are saved in this browser.</p>
+            </div>
+            <div class="two">
+                <section class="panel" id="studentFormPanel">
+                    <h3>Student Information</h3>
+                    <form id="studentForm" novalidate>
+                        <label for="name">Full Name</label><input id="name" placeholder="e.g. Abebe Kebede">
+                        <div class="error" id="e-name"></div>
+                        <label for="sid">Student ID <span class="muted"
+                                style="font-weight:normal">(auto-generated)</span></label><input id="sid" readonly
+                            aria-readonly="true">
+                        <div class="muted" style="font-size:.8rem">The system assigns this ID automatically when you
+                            create the card.</div>
+                        <label for="sex">Sex</label><select id="sex">
+                            <option value="">Select</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                        </select>
+                        <div class="error" id="e-sex"></div>
+                        <label for="dept">Department</label><select id="dept">
+                            <option value="">Select department</option>
+                            <option>Data Science</option>
+                            <option>Computer Science</option>
+                            <option>Information Technology</option>
+                            <option>Software Engineering</option>
+                            <option>Other</option>
+                        </select>
+                        <div class="error" id="e-dept"></div>
+                        <label for="year">Academic Year</label><select id="year">
+                            <option>1st Year</option>
+                            <option selected>2nd Year</option>
+                            <option>3rd Year</option>
+                            <option>4th Year</option>
+                            <option>5th Year</option>
+                        </select>
+                        <label for="phone">Phone Number</label><input id="phone" type="tel" placeholder="09XXXXXXXX">
+                        <div class="error" id="e-phone"></div>
+                        <label for="photo">Student Photo</label><input id="photo" type="file" accept="image/*">
+                        <div class="error" id="e-photo"></div>
+                        <img id="preview" alt="Photo preview"
+                            style="display:none;width:90px;height:120px;object-fit:cover;margin-top:8px">
+                        <button class="btn blue" type="submit">Create ID Card</button> <button class="btn no-print"
+                            type="reset" id="clearBtn">Clear</button>
+                    </form>
+                </section>
+                <section class="panel" id="cardPanel">
+                    <h3>ID Card Preview</h3>
+                    <div id="empty" class="muted">Your card will appear here after registration.</div>
+                    <div id="cardArea" style="display:none">
+                        <div id="cardFront" class="eid"></div>
+                        <div id="cardBack" class="eid"></div>
+                    </div>
+                    <div id="cardActions" class="no-print" style="display:none;margin-top:12px"><button class="btn blue"
+                            id="print" type="button">Print Card</button> <a class="link" href="students.html">View all
+                            registered students →</a></div>
+                </section>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p><strong>Bahir Dar University – Student Digital ID Project</strong></p>    
+        <p>This project was published by 2<sup>nd</sup> year data science students from section A group 1</p>
+    
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

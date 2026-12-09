@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | BDU CampusID</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   <header>
+        <div class="nav">
+            <a class="brand" href="index.html">BDU CampusID</a>
+            <nav><a href="index.html">Home</a><a href="about.html">About Us</a><a href="registration.html">Register
+                    Student</a><a href="students.html">Students</a><a href="contact.html" class="active">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page">
+            <div class="panel" style="max-width:760px;margin:auto">
+                <h2>Contact Us</h2>
+                <p class="muted">Send a question or suggestion about this student project.</p>
+                <form id="contactForm">
+                    <label for="cname">Full Name</label><input id="cname" required placeholder="Your name">
+                    <label for="email">Email Address</label><input id="email" type="email" required
+                        placeholder="name@example.com">
+                    <label for="subject">Subject</label><input id="subject" required placeholder="Message subject">
+                    <label for="message">Message</label><textarea id="message" required
+                        placeholder="Write your message here..."></textarea>
+                    <button class="btn blue" type="submit">Submit Message</button>
+                    <div id="notice" class="notice">Thank you. This demo form has accepted your message, but it does not
+                        send email.</div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p><strong>Bahir Dar University – Student Digital ID Project</strong></p>        
+        <p>This project was published by 2<sup>nd</sup> year data science students from section A group 1</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

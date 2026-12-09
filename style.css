@@ -1,0 +1,525 @@
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f5f7fa;
+  color: #202b38;
+  line-height: 1.6;
+}
+
+h2 {
+  color:#123f70;
+  margin-top: 0;
+}
+
+.muted {
+  color:#64748b;
+}
+
+.link {
+  color:#e9eff3;
+  font-weight: 700;
+}
+
+
+/* ---------- 2. Header and navigation ---------- */
+header {
+  background: #0b45af;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav {
+  max-width: 1080px;
+  margin: auto;
+  padding: 13px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-weight: 800;
+  color:#e4e7eb;
+  font-size: 1.12rem;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  gap: 19px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #e0e5eb;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+nav a:hover {
+  color:rgb(14, 14, 12) ;
+  background-color: #c7fa0f;
+}
+
+nav a.active {
+  color:123f70;
+  border-bottom: 2px solid var(--gold);
+}
+
+
+/* ---------- 3. Page layout ---------- */
+main {
+  max-width: 1080px;
+  margin: auto;
+  padding: 28px 20px 60px;
+}
+
+.page {
+  scroll-margin-top: 85px;
+  margin-bottom: 38px;
+}
+
+.pagehead {
+  margin: 6px 0 20px;
+}
+
+.pagehead h1 {
+  color: #123f70;
+  margin: 0 0 6px;
+  font-size: 1.9rem;
+}
+
+.hero {
+  background: #123f70;
+  color: #fff;
+  border-radius: 14px;
+  padding: 48px 38px;
+  margin: 12px 0 25px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+  margin: 0 0 14px;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #e5edf6;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+ .card,.panel {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  padding: 20px;
+}
+
+.card h3 {
+  margin: 8px 0;
+  color: #123f70;
+}
+
+.icon {
+  font-size: 1.8rem;
+}
+
+.campus-photo {
+  margin: 0 0 25px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+}
+
+.campus-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 380px;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.campus-photo p {
+  margin: 0;
+  padding: 9px 14px;
+  font-size: 0.85rem;
+  color:#64748b;
+  text-align: center;
+}
+
+
+/* ---------- 4. Buttons ---------- */
+.btn {
+  display: inline-block;
+  background: #e3ad43;
+  color: #172b40;
+  text-decoration: none;
+  border: 0;
+  border-radius: 7px;
+  padding: 11px 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn.blue {
+  background: #123f70;
+  color: #fff;
+}
+
+
+/* ---------- 5. Forms ---------- */
+label {
+  display: block;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin: 12px 0 5px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font: inherit;
+  background: #fff;
+}
+
+textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.error {
+  color: #b42318;
+  font-size: 0.82rem;
+  min-height: 17px;
+}
+
+.notice {
+  display: none;
+  padding: 12px;
+  background: #e8f5ee;
+  color: #176b45;
+  border-radius: 7px;
+  margin-top: 12px;
+}
+
+/* The auto-generated ID box looks different so people know it is read-only */
+#sid {
+  background: #eef3f9;
+  font-weight: 700;
+  color: #123f70;
+}
+
+
+/* ---------- 6. Student table ---------- */
+.tbl-wrap {
+  overflow-x: auto;
+  margin-top: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  min-width: 700px;
+}
+
+.tbl th,
+.tbl td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e2e8;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.tbl th {
+  background: #eef3f9;
+  color: #123f70;
+  white-space: nowrap;
+}
+
+.tbl tr:last-child td {
+  border-bottom: 0;
+}
+
+.tbl img {
+  display: block;
+  width: 36px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.tbl .btn {
+  padding: 4px 9px;
+  font-size: 0.8rem;
+}
+
+.tbl .btn.red {
+  background: #c62828;
+  color: #fff;
+}
+
+
+/* ---------- 7. Footer ---------- */
+footer {
+  background: #102f50;
+  color: #dbe7f3;
+  text-align: center;
+  padding: 22px 15px;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 4px;
+}
+
+
+/* ---------- 8. Small screens ---------- */
+@media (max-width: 700px) {
+  .nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 32px 23px;
+  }
+
+  .grid,
+  .two {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ---------- 9. Printing: show only the ID card ---------- */
+@media print {
+
+  header,
+  footer,
+  .no-print,
+  #studentFormPanel,
+  .pagehead,
+  #studentListPanel {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  main {
+    padding: 0;
+  }
+
+  .two {
+    display: block;
+  }
+}
+
+
+/* ---------- 10. ID card (front and back) ---------- */
+.eid {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto 14px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #9fb3c8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  font-family: Arial, "Nyala", "Ebrima", "Noto Sans Ethiopic", sans-serif;
+  color: #1c2733;
+  text-align: left;
+  /* keep the colours when printing */
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* top bar with logo and university name */
+.eid .hd {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: #123f70;
+  color: #fff;
+}
+
+.eid .hd b {
+  display: block;
+  font-size: 0.82rem;
+  line-height: 1.25;
+}
+
+.eid .hd small {
+  font-size: 0.66rem;
+  opacity: 0.92;
+}
+
+.eid .logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #e3ad43;
+  color: #123f70;
+  font-weight: 800;
+  font-size: 0.72rem;
+  display: flex;
+  align-items: front;
+  justify-content: front;
+  flex: none;
+}
+
+/* front: photo on the left, details on the right */
+.eid .bd {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+}
+
+.eid .ph {
+  width: 96px;
+  flex: none;
+}
+
+.eid .ph img {
+  width: 96px;
+  height: 128px;
+  object-fit: cover;
+  border: 2px solid #123f70;
+  border-radius: 4px;
+  display: block;
+}
+
+.eid .ph .yr {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 0.66rem;
+  color: #123f70;
+  font-weight: 700;
+}
+
+.eid .fl {
+  flex: 1;
+  min-width: 0;
+}
+
+.eid .row {
+  margin-bottom: 5px;
+}
+
+.eid .lb {
+  display: block;
+  color: #5b6b7c;
+  font-size: 0.6rem;
+  line-height: 1.2;
+}
+
+.eid .vl {
+  font-weight: 700;
+  font-size: 0.78rem;
+  word-break: break-word;
+  line-height: 1.25;
+}
+
+.eid .vl.big {
+  font-size: 0.9rem;
+}
+
+.eid .two2 {
+  display: flex;
+  gap: 14px;
+}
+
+.eid .idn {
+  font-family: "Courier New", monospace;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  color: #123f70;
+  font-weight: 700;
+}
+
+.eid .ft {
+  padding: 5px 12px;
+  background: #eef3f9;
+  font-size: 0.6rem;
+  color: #5b6b7c;
+  text-align: center;
+}
+
+/* back: QR code on the left, text on the right */
+.eid .bk {
+  display: flex;
+  gap: 14px;
+  padding: 14px 12px;
+  align-items: center;
+}
+
+.eid .qr {
+  flex: none;
+  width: 112px;
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cbd5e1;
+  padding: 4px;
+  background: #fff;
+  font-size: 0.65rem;
+  text-align: center;
+  color: #5b6b7c;
+}
+
+.eid .qr svg {
+  display: block;
+  width: 100px;
+  height: 100px;
+}
+
+.eid .sign {
+  margin-top: 16px;
+  border-top: 1px solid #7b8896;
+  font-size: 0.6rem;
+  color: #5b6b7c;
+  padding-top: 2px;
+}
