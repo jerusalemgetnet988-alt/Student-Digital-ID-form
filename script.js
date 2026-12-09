@@ -442,15 +442,7 @@ function setupStudentsPage() {
       drawTable();
     }
   });
-searchBox.addEventListener("input",drawTable);
-$("restore").addEventListener("click",() => {
-  const students = loadStudents();
-  makeDemoStudents().forEach(d => {
-    if (!students.some(s => s.id === d.id)) students.push(d);
-  });
-  saveStudents(students);
-  drawTable();
-});
+
 drawTable();
 }
 document.addEventListener("DOMContentLoaded", () => {
